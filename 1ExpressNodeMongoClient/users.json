@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Krish",
+        "age": 21,
+        "gender": "Male"
+    },
+    {
+        "id": 2,
+        "name": "Arnav",
+        "age": 20,
+        "gender": "Male"
+    },
+    {
+        "id": 3,
+        "name": "Arhan",
+        "age": 18,
+        "gender": "Male"
+    },
+    {
+        "id": 4,
+        "name": "Arav",
+        "age": 19,
+        "gender": "Male"
+    }
+]
