@@ -40,12 +40,40 @@ const AddStudent = () => {
             <div className='bg-white/70 items-center justify-center backdrop-blur-md flex py-5 h-[auto] w-2/5 rounded-2xl'>
                 <form className='flex w-1/2 flex-col gap-5' onSubmit={postUser}>
                     <div className='flex flex-col gap-3'>
-                        <label htmlFor="name" className='text-black text-xl'>Name:</label>
+                        <label htmlFor="name" className='text-black text-xl'>Student Name:</label>
                         <input className='rounded-lg border px-2 py-3 text-black' id='name' type="text" placeholder='Name' value={name} onChange={(e) => setName(e.target.value)} />
                     </div>
                     <div className='flex flex-col gap-3'>
-                        <label htmlFor="age" className='text-black text-xl'>Age:</label>
+                        <label htmlFor="age" className='text-black text-xl'>Student Age:</label>
                         <input className='rounded-lg border px-2 py-3 text-black' id='age' type="text" placeholder='Age' value={age} onChange={(e) => setAge(e.target.value)} />
+                    </div>
+                    <div className='flex flex-col gap-3'>
+                        <label htmlFor="email" className='text-black text-xl'>Student Email:</label>
+                        <input className='rounded-lg border px-2 py-3 text-black' id='email' type="text" placeholder='Email' value={email} onChange={(e) => setEmail(e.target.value)} />
+                    </div>
+                    <div className='flex flex-col gap-3'>
+                        <label htmlFor="email" className='text-black text-xl'>Student Email (optinal):</label>
+                        <input className='rounded-lg border px-2 py-3 text-black' id='email' type="text" placeholder='Email' value={email} onChange={(e) => setEmail(e.target.value)} />
+                    </div>
+                    <div className='flex flex-col gap-3'>
+                        <label htmlFor="email" className='text-black text-xl'>Father's Email:</label>
+                        <input className='rounded-lg border px-2 py-3 text-black' id='email' type="text" placeholder='Email' value={email} onChange={(e) => setEmail(e.target.value)} />
+                    </div>
+                    <div className='flex flex-col gap-3'>
+                        <label htmlFor="email" className='text-black text-xl'>Mother's Email:</label>
+                        <input className='rounded-lg border px-2 py-3 text-black' id='email' type="text" placeholder='Email' value={email} onChange={(e) => setEmail(e.target.value)} />
+                    </div>
+                    <div className='flex flex-col gap-3'>
+                        <label htmlFor="email" className='text-black text-xl'>Father's Phone Number:</label>
+                        <input className='rounded-lg border px-2 py-3 text-black' id='email' type="text" placeholder='Email' value={email} onChange={(e) => setEmail(e.target.value)} />
+                    </div>
+                    <div className='flex flex-col gap-3'>
+                        <label htmlFor="email" className='text-black text-xl'>Mother's Phone Number (optinal):</label>
+                        <input className='rounded-lg border px-2 py-3 text-black' id='email' type="text" placeholder='Email' value={email} onChange={(e) => setEmail(e.target.value)} />
+                    </div>
+                    <div className='flex flex-col gap-3'>
+                        <label htmlFor="email" className='text-black text-xl'>Email:</label>
+                        <input className='rounded-lg border px-2 py-3 text-black' id='email' type="text" placeholder='Email' value={email} onChange={(e) => setEmail(e.target.value)} />
                     </div>
                     <div className='flex flex-col gap-3'>
                         <label htmlFor="email" className='text-black text-xl'>Email:</label>

@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/krish-ka-coding/Node-with-MongoDb/issues"
   },
-  "homepage": "https://github.com/krish-ka-coding/Node-with-MongoDb#readme"
+  "homepage": "https://github.com/krish-ka-coding/Node-with-MongoDb#readme",
+  "dependencies": {
+    "mongoose": "^9.3.0"
+  }
 }
